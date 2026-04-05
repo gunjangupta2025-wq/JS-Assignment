@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<header>
+
+	<head>
+		<link rel="stylesheet" href="style.css">
+		<meta charset="utf-8">
+		<title>Assignment 4</title>
+	</head>
+</header>
+<script src="Assignment4_Ques1.js"></script>
+<script src="Assignment4_Ques2.js"></script>
+<script src="Assignment4_Ques3.js"></script>
+<script src="Assignment4_Ques4.js"></script>
+<script src="Assignment4_Ques5.js"></script>
+<script src="Assignment4_Ques6.js"></script>
+
+<body>
+	<h3> Question 1: </h3>
+	<br> This question takes the value of L, R and K from the user and then returns <br> the number 'x' such that: <br>
+	<ol>
+		<li> L <= x <=R <li> x is divisible by k</li>
+		<li> the sum of digits if x is a prime number</li>
+		<li> x does not contain the digit 0
+		</li>
+	</ol>
+	<br> <br> <br>
+	<span>
+		<button type="button" onclick="q1_L()">Enter L</button>
+
+		<button type="button" onclick="q1_R()">Enter R</button>
+
+		<button type="button" onclick="q1_K()">Enter K</button>
+
+		<button type="button" onclick="answer1()">Answer</button>
+
+	</span>
+
+
+
+	<h3>Question 2: </h3>
+	<br> This question takes the value of N and a student's seed value from the user and then repeats <br> the
+	following 3 times:<br>
+	<ol>
+		<li> if the current number is even, replace it with N / 2 + seed </li>
+		<li> otherwise, replace it with N * 3 - seed </li>
+		After 3 steps:
+		<li> print YES if the final number is between 100 and 999 inclusive, and </li>
+		<li> the middle digit of the final number is equal to the seed </li>
+	</ol>
+	Otherwise print NO.
+	<br> <br> <br>
+	<span>
+		<button type="button" onclick="q2_n()">Enter N</button>
+
+		<button type="button" onclick="q2_seed()">Enter Seed (should be between 0 and 9)</button>
+
+		<button type="button" onclick="answer2()">Answer</button>
+
+	</span>
+
+	<br> <br>
+
+
+	<h3> Question 3: </h3>
+	<br> This question takes the value of N and K from the user and then returns <br> the non-negative
+	integer 'X' such that: <br>
+	<ol>
+		<li> N + X is a palindrome number </li>
+		<li> N + X is divisible by K </li>
+	</ol>
+	And if no such number X exists for 0 <= X <=100000, it prints -1. <br> <br> <br>
+		<span>
+			<button type="button" onclick="q3_n()">Enter N</button>
+
+			<button type="button" onclick="q3_k()">Enter K (betwen 2 and 9)</button>
+
+			<button type="button" onclick="answer3()">Answer</button>
+
+		</span>
+
+		<br> <br>
+
+
+		<h3> Question 4: </h3>
+		<br> This question takes the value of base, distance and minutes_late from the user and then returns <br> the
+		fare for a ride which is calculated as: <br>
+		<ol>
+			<li> fare = base + 7 * distance </li>
+			<li> if minutes_late > 15, add 20</li>
+			<li> if distance > 10, add [10% of fare] </li>
+			<li> if seed is odd, subtract seed </li>
+			<li> otherwise, add seed </li>
+			<li> finally, round the result up to the nearest multiple of 5 </li>
+		</ol>
+		<br> <br> <br>
+		<span>
+			<button type="button" onclick="ques_base()">Enter base</button>
+
+			<button type="button" onclick="ques_distance()">Enter distance</button>
+
+			<button type="button" onclick="ques_minutes_late()">Enter minutes_late</button>
+			<button type="button" onclick="ques_seed()">Enter seed</button>
+
+			<button type="button" onclick="answer4()">Answer</button>
+
+		</span>
+
+		<br> <br>
+
+
+		<h3> Question 5: </h3>
+		<br> This question takes the value of N and seed from the user and then returns
+		<br> the smallest positive integer 'm' such that that the sum of all numbers
+		<br> from 1 to m that are not divisible by (seed + 2) is at least N. <br> It prints:
+		<ol>
+			<li> the value of m </li>
+			<li> the computed sum </li>
+		</ol>
+		<br> <br> <br>
+		<span>
+			<button type="button" onclick="q5_N()">Enter N</button>
+
+			<button type="button" onclick="q5_seed()">Enter seed (between 0 to 9)</button>
+
+			<button type="button" onclick="answer5()">Answer</button>
+
+		</span>
+
+		<br> <br>
+
+		<h3> Question 6: </h3>
+		<br> This question takes the value of a: number of correct answers, <br> b: number of partially correct
+		answers <br>
+		and c: number of wrong answers from the user and then returns <br> the score computed as: <br> score =
+		3a + b - 2c <br>
+		Then it applies the rules: <br>
+		<ol>
+			<li> if the score becomes negative, replace it with 0 </li>
+			<li> if a + b + c > 50, subtract 10 </li>
+			<li>final result determines status: <ul>
+					<li> PASS if score ≥ 60 </li>
+					<li> FAIL otherwise </li>
+				</ul>
+		</ol>
+		<br> <br> <br>
+		<span>
+			<button type="button" onclick="a()">Enter a</button>
+
+			<button type="button" onclick="b()">Enter b</button>
+
+			<button type="button" onclick="c()">Enter c</button>
+
+			<button type="button" onclick="answer6()">Answer</button>
+
+		</span>
+
+		<br> <br>
+
+
+
+
+</body>
